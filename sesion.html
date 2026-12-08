@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tu cuenta y tu mascota | Lumy Pets</title>
+  <link rel="icon" href="Iconos/LOGO.png">
+  <link rel="stylesheet" href="sesion.css">
+</head>
+<body>
+  <main class="creador">
+
+    <!-- PASO 1: CREAR CUENTA O INICIAR SESIÓN -->
+    <section id="paso-registro">
+      <a class="volver" href="index.html">← Volver a la tienda</a>
+      <h1 id="titulo-registro">Crea tu cuenta</h1>
+      <p class="intro" id="intro-registro">Ingresa tus datos antes de crear a tu peludito.</p>
+
+      <div class="pestanas" role="tablist">
+        <button type="button" class="pestana activo" id="tab-up" role="tab" aria-selected="true">Crear cuenta</button>
+        <button type="button" class="pestana" id="tab-in" role="tab" aria-selected="false">Ya tengo cuenta</button>
+      </div>
+
+      <form id="form-cuenta" novalidate>
+        <div class="grupo" id="grupo-nombre">
+          <label for="usuario-nombre">Tu nombre</label>
+          <input type="text" id="usuario-nombre" placeholder="Ej: Camila" autocomplete="name">
+        </div>
+        <div class="grupo">
+          <label for="usuario-correo">Correo electrónico</label>
+          <input type="email" id="usuario-correo" placeholder="camila@correo.com" autocomplete="email">
+        </div>
+        <div class="grupo">
+          <label for="usuario-clave" id="lb-clave">Contraseña (mínimo 8 caracteres)</label>
+          <div class="campo-clave">
+            <input type="password" id="usuario-clave" placeholder="••••••••" autocomplete="new-password">
+            <button type="button" class="ver-clave" data-target="usuario-clave" aria-label="Mostrar contraseña">Ver</button>
+          </div>
+          <div class="fuerza" id="fuerza" hidden>
+            <div class="fuerza-barra"><span></span></div>
+            <small id="fuerza-txt"></small>
+          </div>
+        </div>
+        <div class="grupo" id="grupo-clave2">
+          <label for="usuario-clave2">Repite la contraseña</label>
+          <div class="campo-clave">
+            <input type="password" id="usuario-clave2" placeholder="••••••••" autocomplete="new-password">
+            <button type="button" class="ver-clave" data-target="usuario-clave2" aria-label="Mostrar contraseña">Ver</button>
+          </div>
+        </div>
+
+        <div class="acciones">
+          <button type="submit" class="btn principal" id="btn-ir-avatar">Crear cuenta</button>
+        </div>
+      </form>
+      <p id="mensaje-registro" role="alert"></p>
+      <p class="aviso">Usaremos tus datos solo para contactarte sobre tus pedidos. Tu contraseña se guarda cifrada y nunca se envía por correo.</p>
+    </section>
+
+    <!-- PASO 2: CREADOR DE AVATAR (empieza oculto) -->
+    <section id="paso-avatar" hidden>
+      <h1>Crea el avatar de tu mascota</h1>
+      <p class="intro" id="saludo">Elige cómo es tu peludito y guárdalo.</p>
+
+      <div class="contenido">
+        <!-- Las capas se apilan en este orden (de atrás hacia adelante) -->
+        <section class="vista">
+          <div class="avatar" id="avatar" role="img" aria-label="Avatar de tu mascota">
+            <img data-capa="fondo" alt="">
+            <img data-capa="cuerpo" alt="">
+            <img data-capa="orejas" alt="">
+            <img data-capa="cabeza" alt="">
+            <img data-capa="manchas" alt="">
+            <img data-capa="hocico" alt="">
+            <img data-capa="nariz" alt="">
+            <img data-capa="ojos" alt="">
+            <img data-capa="bigotes" alt="">
+            <img data-capa="accesorio" alt="">
+          </div>
+          <label for="nombre">Nombre de tu mascota</label>
+          <input type="text" id="nombre" maxlength="20" placeholder="Ej: Luna" autocomplete="off">
+        </section>
+
+        <!-- El JavaScript crea los botones dentro de cada contenedor -->
+        <section class="opciones">
+          <div class="grupo"><h2>Especie</h2><div class="botones" id="op-especie"></div></div>
+          <div class="grupo"><h2>Color del pelaje</h2><div class="botones" id="op-pelaje"></div></div>
+          <div class="grupo"><h2>Manchas</h2><div class="botones" id="op-patron"></div></div>
+          <div class="grupo" id="grupo-color-patron"><h2>Color de las manchas</h2><div class="botones" id="op-color-patron"></div></div>
+          <div class="grupo"><h2>Fondo</h2><div class="botones" id="op-fondo"></div></div>
+          <div class="grupo"><h2>Accesorio</h2><div class="botones" id="op-accesorio"></div></div>
+          <div class="grupo" id="grupo-color-accesorio"><h2>Color del accesorio</h2><div class="botones" id="op-color-accesorio"></div></div>
+        </section>
+      </div>
+
+      <div class="acciones">
+        <button type="button" class="btn secundario" id="btn-azar">Sorpréndeme</button>
+        <button type="button" class="btn principal" id="btn-guardar">Guardar mascota</button>
+      </div>
+      <p id="mensaje" role="status"></p>
+      <p class="aviso"><button type="button" class="enlace" id="btn-salir">Cerrar sesión</button></p>
+    </section>
+
+    <!-- PASO 3: LISTO -->
+    <section id="paso-final" hidden>
+      <h1 id="titulo-final">¡Mascota creada!</h1>
+      <p class="intro" id="resumen-final"></p>
+      <div class="avatar" id="avatar-final" role="img" aria-label="Tu mascota guardada"></div>
+
+      <div class="acciones">
+        <button type="button" class="btn secundario" id="btn-volver">Editar mascota</button>
+        <a href="index.html" class="btn principal" id="ir-inicio">Ir al inicio</a>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="comun.js"></script>
+  <script src="cuentas.js"></script>
+  <script src="sesion.js"></script>
+</body>
+</html>

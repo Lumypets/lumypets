@@ -1,0 +1,209 @@
+:root {
+  --rosa: #F8D7E0;
+  --cafe: #C8A27C;
+  --azul: #CFE8F5;
+  --crema: #FFF8F2;
+  --texto: #5A4030;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--crema);
+  color: var(--texto);
+  font-family: "Trebuchet MS", Arial, sans-serif;
+}
+
+.creador {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 32px 20px 48px;
+}
+
+h1 { margin: 0 0 4px; text-align: center; }
+.intro { margin: 0 0 28px; text-align: center; opacity: .8; }
+
+.contenido {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+/* ----- Vista previa del avatar ----- */
+.vista { text-align: center; }
+
+.avatar {
+  position: relative;
+  width: 280px;
+  height: 280px;
+  margin: 0 auto 16px;
+}
+.avatar img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.avatar img[hidden] { display: none; }
+
+.vista label { display: block; margin-bottom: 6px; font-weight: bold; }
+.vista input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 2px solid var(--cafe);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--texto);
+  font-size: 1rem;
+  text-align: center;
+}
+.vista input:focus { outline: 3px solid var(--azul); }
+
+/* ----- Opciones ----- */
+.grupo { margin-bottom: 20px; }
+.grupo[hidden] { display: none; }
+.grupo h2 { margin: 0 0 8px; font-size: 1rem; }
+
+.botones { display: flex; flex-wrap: wrap; gap: 8px; }
+
+.btn-texto {
+  padding: 8px 16px;
+  border: 2px solid var(--cafe);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--texto);
+  font-size: .95rem;
+  cursor: pointer;
+}
+.btn-texto:hover { background: var(--rosa); }
+.btn-texto.activo { background: var(--cafe); color: var(--texto); }
+
+.muestra {
+  width: 38px;
+  height: 38px;
+  border: 2px solid rgba(90, 64, 48, .25);
+  border-radius: 50%;
+  cursor: pointer;
+}
+.muestra:hover { transform: scale(1.1); }
+.muestra.activo {
+  border-color: var(--texto);
+  box-shadow: 0 0 0 3px var(--azul);
+}
+
+/* ----- Botones de acción ----- */
+.acciones {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 12px;
+}
+.btn {
+  padding: 12px 28px;
+  border: none;
+  border-radius: 999px;
+  font-size: 1rem;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+.btn.principal { background: var(--cafe); color: var(--texto); }
+.btn.secundario { background: var(--azul); color: var(--texto); }
+.btn:hover { filter: brightness(.95); }
+
+#mensaje { min-height: 1.5em; margin-top: 16px; text-align: center; font-weight: bold; }
+
+/* ----- Celular ----- */
+@media (max-width: 720px) {
+  .contenido { grid-template-columns: 1fr; }
+}
+
+/* =========================================================
+   ESTILOS NUEVOS PARA PASO 1 (REGISTRO) Y PASO 3 (FINAL)
+   ========================================================= */
+[hidden] { display: none !important; }
+
+#paso-registro,
+#paso-final {
+  max-width: 420px;
+  margin: 20px auto;
+  background: #fff;
+  padding: 32px 28px;
+  border-radius: 24px;
+  border: 2px solid var(--rosa);
+}
+
+#paso-registro label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+#paso-registro input {
+  width: 100%;
+  padding: 10px 16px;
+  border: 2px solid var(--cafe);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--texto);
+  font-size: 1rem;
+}
+
+#paso-registro input:focus {
+  outline: 3px solid var(--azul);
+}
+
+#mensaje-registro {
+  min-height: 1.5em;
+  margin-top: 16px;
+  text-align: center;
+  font-weight: bold;
+  color: #C0564B;
+}
+
+/* =========================================================
+   AGREGADOS: pestañas de cuenta, avisos y enlace de salir
+   ========================================================= */
+.pestanas { display: flex; gap: 8px; justify-content: center; margin-bottom: 18px; }
+.pestana {
+  padding: 8px 18px;
+  border: 2px solid var(--cafe);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--texto);
+  font-size: .95rem;
+  cursor: pointer;
+}
+.pestana.activo { background: var(--cafe); }
+#paso-registro .grupo { margin-bottom: 16px; }
+.aviso { font-size: .85rem; opacity: .75; margin: 14px 0 0; text-align: center; }
+.enlace { background: none; border: 0; color: var(--texto); text-decoration: underline; cursor: pointer; font-size: .9rem; }
+#paso-final .intro { margin-bottom: 16px; }
+
+/* =========================================================
+   MEJORAS: enlace de volver, ver contraseña, medidor de seguridad
+   ========================================================= */
+.volver { display: inline-block; margin-bottom: 12px; color: var(--texto); font-size: .9rem; }
+.pestana[aria-selected="true"] { background: var(--cafe); }
+button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid #6BB3DB; outline-offset: 2px; }
+
+.campo-clave { position: relative; }
+.campo-clave input { padding-right: 64px; }
+.ver-clave {
+  position: absolute; top: 50%; right: 8px; transform: translateY(-50%);
+  border: 0; background: var(--azul); color: var(--texto);
+  border-radius: 999px; padding: 4px 12px; font-size: .8rem; cursor: pointer;
+}
+
+.fuerza { margin-top: 8px; }
+.fuerza-barra { height: 6px; border-radius: 99px; background: #eadfd4; overflow: hidden; }
+.fuerza-barra span { display: block; height: 100%; width: 0; border-radius: 99px; background: #C0564B; transition: width .25s, background .25s; }
+.fuerza[data-nivel="2"] .fuerza-barra span { background: #E39A55; }
+.fuerza[data-nivel="3"] .fuerza-barra span { background: #8DBB6B; }
+.fuerza[data-nivel="4"] .fuerza-barra span { background: #4E9A5B; }
+.fuerza small { display: block; margin-top: 4px; opacity: .8; }
+
+.btn:disabled { opacity: .6; cursor: wait; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }

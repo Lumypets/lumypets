@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Snacks y gomitas | Lumy Pets</title>
+    <meta name="description" content="Conoce las gomitas y snacks naturales de Lumy Pets para perros y gatos. Elige, agrega a tu pedido y te escribimos.">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="icon" href="Iconos/LOGO.png">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="extras.css">
+</head>
+
+<body>
+
+<nav>
+    <div class="wrap">
+        <a class="logo" href="index.html" aria-label="Lumy Pets, inicio">
+        <span class="logo-t">Lumy <b>Pets</b></span>
+        </a>
+        <button id="menu" aria-label="Abrir menú" aria-expanded="false" aria-controls="links">☰</button>
+        <ul id="links">
+            <li><a class="l" href="index.html">Inicio</a></li>
+            <li><a class="l" href="snacks.html">Snacks</a></li>
+            <li><a class="l" href="index.html#nosotras">Nosotras</a></li>
+            <li><a class="l" href="index.html#pedido">Pedidos</a></li>
+            <li><a class="l" href="index.html#contacto">Contáctanos</a></li>
+        </ul>
+        <a href="sesion.html" class="boton-enlace" id="ses">Iniciar sesión</a>
+        <button type="button" class="boton-enlace" id="salir" hidden>Salir</button>
+    </div>
+</nav>
+
+<main>
+<section id="snacks">
+ <div class="wrap">
+  <div class="center">
+   <h1 class="titulo-pagina">Nuestros snacks</h1>
+   <p class="sub">Elige para quién es el premio y mira todo lo que preparamos.</p>
+  </div>
+
+  <!-- Buscador -->
+  <div class="buscador">
+   <input type="search" id="buscar" placeholder="Buscar por nombre o ingrediente (ej: pollo, yogur)" aria-label="Buscar snack" autocomplete="off">
+  </div>
+
+  <!-- Filtros: por mascota y por tipo de producto -->
+  <div class="chips" id="chips-especie">
+   <button class="chip on" data-f="todos">Todos</button>
+   <button class="chip" data-f="Perros">🐶 Perros</button>
+   <button class="chip" data-f="Gatos">🐱 Gatos</button>
+  </div>
+  <div class="chips" id="chips-linea">
+   <button class="chip on" data-f="todos">Todo</button>
+   <button class="chip" data-f="Gomita">Gomitas</button>
+   <button class="chip" data-f="Snack">Snacks</button>
+  </div>
+
+  <!-- Aquí snacks.js dibuja las tarjetas -->
+  <p class="contador" id="contador" aria-live="polite"></p>
+  <div class="grid" id="grid"></div>
+
+  <div class="center mt">
+   <p class="sub">¿Ya elegiste? Haz tu pedido en un minuto.</p>
+   <a class="btn" href="#" data-pedido="">Hacer mi pedido</a>
+   <p class="note">Son complementos: no reemplazan el alimento diario ni la consulta con tu veterinario.</p>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="logo-t foot-logo">Lumy <span>Pets</span> 🐾</div>
+ <small>© <span id="yr">2026</span> Lumy Pets. Todos los derechos reservados.</small>
+ <small>Logo, diseños, textos y avatares son propiedad de Lumy Pets. Prohibida su reproducción sin autorización.</small>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="comun.js"></script>
+<script src="cuentas.js"></script>
+<script src="productos.js"></script>
+<script src="barra.js"></script>
+<script src="pedido.js"></script>
+<script src="snacks.js"></script>
+</body>
+</html>
