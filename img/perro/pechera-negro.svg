@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Pechera y franja perro negro">
+<title>Pechera y franja perro negro</title>
+<g>
+<defs>
+<clipPath id="h"><ellipse cx="100" cy="100" rx="44.5" ry="40.5"/></clipPath>
+<clipPath id="b"><ellipse cx="100" cy="184" rx="52.5" ry="36.5"/></clipPath>
+<clipPath id="m"><circle cx="100" cy="100" r="96"/></clipPath>
+</defs><ellipse cx="100" cy="86" rx="10" ry="32" fill="#3B3633" clip-path="url(#h)"/><g clip-path="url(#m)"><ellipse cx="100" cy="186" rx="24" ry="34" fill="#3B3633" clip-path="url(#b)"/></g>
+</g>
+</svg>

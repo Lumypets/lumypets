@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Manchas gato blanco">
+<title>Manchas gato blanco</title>
+<g>
+<defs>
+<clipPath id="h"><ellipse cx="100" cy="102" rx="46.5" ry="38.5"/></clipPath>
+<clipPath id="b"><ellipse cx="100" cy="184" rx="52.5" ry="36.5"/></clipPath>
+<clipPath id="m"><circle cx="100" cy="100" r="96"/></clipPath>
+<mask id="o"><rect width="200" height="200" fill="#000"/><polygon points="144.5,79.7 142.7,36.5 104.9,61.7" fill="#fff"/><ellipse cx="100" cy="102" rx="49.5" ry="41.5" fill="#000"/></mask>
+</defs><rect width="200" height="200" fill="#FFFDF9" mask="url(#o)"/><circle cx="80" cy="92" r="15" fill="#FFFDF9" clip-path="url(#h)"/><g clip-path="url(#m)"><ellipse cx="60" cy="182" rx="18" ry="14" fill="#FFFDF9" clip-path="url(#b)"/></g>
+</g>
+</svg>

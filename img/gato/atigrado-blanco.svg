@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Rayas gato blanco">
+<title>Rayas gato blanco</title>
+<g>
+<defs>
+<clipPath id="h"><ellipse cx="100" cy="102" rx="46.5" ry="38.5"/></clipPath>
+<clipPath id="b"><ellipse cx="100" cy="184" rx="52.5" ry="36.5"/></clipPath>
+<clipPath id="m"><circle cx="100" cy="100" r="96"/></clipPath>
+</defs><g clip-path="url(#h)"><path d="M90 66 L92 80 M100 64 L100 80 M110 66 L108 80 M54 98 L68 101 M52 108 L66 109 M146 98 L132 101 M148 108 L134 109" fill="none" stroke="#FFFDF9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+</svg>

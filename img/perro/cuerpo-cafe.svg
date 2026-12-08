@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Cuerpo perro cafe">
+<title>Cuerpo perro cafe</title>
+<defs><clipPath id="marco"><circle cx="100" cy="100" r="96"/></clipPath></defs>
+<g clip-path="url(#marco)">
+<ellipse cx="100" cy="184" rx="54" ry="38" fill="#C8A27C" stroke="#FFF8F2" stroke-width="3" stroke-linejoin="round"/>
+</g>
+</svg>

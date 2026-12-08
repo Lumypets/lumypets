@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Pecho y hocico gato chocolate">
+<title>Pecho y hocico gato chocolate</title>
+<g>
+<defs>
+<clipPath id="h"><ellipse cx="100" cy="102" rx="46.5" ry="38.5"/></clipPath>
+<clipPath id="b"><ellipse cx="100" cy="184" rx="52.5" ry="36.5"/></clipPath>
+<clipPath id="m"><circle cx="100" cy="100" r="96"/></clipPath>
+</defs><ellipse cx="100" cy="120" rx="22" ry="16" fill="#8A5A3C" clip-path="url(#h)"/><g clip-path="url(#m)"><ellipse cx="100" cy="186" rx="24" ry="34" fill="#8A5A3C" clip-path="url(#b)"/></g>
+</g>
+</svg>

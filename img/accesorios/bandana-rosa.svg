@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Bandana rosa">
+<title>Bandana rosa</title>
+<defs><clipPath id="marco"><circle cx="100" cy="100" r="96"/></clipPath></defs>
+<g clip-path="url(#marco)">
+<polygon points="62,142 138,142 100,186" fill="#F8D7E0" stroke="#F8D7E0" stroke-width="6" stroke-linejoin="round"/>
+</g>
+</svg>
