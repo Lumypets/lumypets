@@ -24,11 +24,15 @@ function store(k, v) {
    Devuelve true si salió bien y false si falló.
    NUNCA se envía la contraseña por correo. */
 async function enviarCorreo(asunto, datos) {
+  // Si el servicio no responde en 15 segundos, se cancela para que el botón no se quede pegado
+  const control = new AbortController();
+  const reloj = setTimeout(() => control.abort(), 15000);
   try {
     const r = await fetch(ENDPOINT_CORREO, {
       method: "POST",
       headers: { "Content-Type": "application/json", "Accept": "application/json" },
-      body: JSON.stringify({ _subject: asunto, _template: "table", _captcha: "false", ...datos })
+      body: JSON.stringify({ _subject: asunto, _template: "table", _captcha: "false", ...datos }),
+      signal: control.signal
     });
     const j = await r.json().catch(() => ({}));
     const ok = r.ok && j.success !== "false" && j.success !== false;
@@ -37,6 +41,8 @@ async function enviarCorreo(asunto, datos) {
   } catch (e) {
     console.warn("⚠️ No se pudo enviar el correo:", e);
     return false;
+  } finally {
+    clearTimeout(reloj);
   }
 }
 

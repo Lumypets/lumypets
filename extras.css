@@ -47,3 +47,7 @@ nav a.l[aria-current="page"]{background:var(--rosa)}
 /* Foco visible en chips */
 .chip:focus-visible,.opt:focus-visible{outline:3px solid var(--azul-d);outline-offset:2px}
 .chip{transition:background .15s,color .15s}
+
+/* Campo de teléfono con el mismo estilo que los demás */
+input[type=tel],input[type=search],input[type=number]{width:100%;padding:12px 16px;border-radius:16px;border:2px solid var(--leche);background:var(--bg);color:var(--tx);font:inherit}
+input[type=tel]:focus,input[type=number]:focus{border-color:var(--azul-d);outline:0}
