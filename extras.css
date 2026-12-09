@@ -51,3 +51,17 @@ nav a.l[aria-current="page"]{background:var(--rosa)}
 /* Campo de teléfono con el mismo estilo que los demás */
 input[type=tel],input[type=search],input[type=number]{width:100%;padding:12px 16px;border-radius:16px;border:2px solid var(--leche);background:var(--bg);color:var(--tx);font:inherit}
 input[type=tel]:focus,input[type=number]:focus{border-color:var(--azul-d);outline:0}
+
+/* =========================================================
+   MODO OSCURO: fondos que estaban fijos en crema
+   ========================================================= */
+@media (prefers-color-scheme:dark){
+  .why{background:#4A3326}
+  .why .it h3{color:var(--tx)}
+  .why .it p{color:var(--mut)}
+  .card{border-color:#6B4A33}
+  nav{border-bottom-color:#6B4A33}
+  .caja-pedido{border-color:var(--cafe)}
+  .dlg-caja{border-color:#6B4A33}
+  .buscador input,input[type=tel],input[type=number]{border-color:#6B4A33}
+}
